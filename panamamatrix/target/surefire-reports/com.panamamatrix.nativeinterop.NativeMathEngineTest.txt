@@ -1,0 +1,18 @@
+-------------------------------------------------------------------------------
+Test set: com.panamamatrix.nativeinterop.NativeMathEngineTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.047 s <<< FAILURE! -- in com.panamamatrix.nativeinterop.NativeMathEngineTest
+com.panamamatrix.nativeinterop.NativeMathEngineTest -- Time elapsed: 0.047 s <<< ERROR!
+java.lang.IllegalStateException: Could not load native library 'C:\Users\Sanika Bhosale\OneDrive\Documents\Desktop\Projects\Sanika-Portfolio-Updated\panamamatrix\target\native\panamamatrix.dll'. Check that it is a valid DLL matching this JVM's architecture.
+	at com.panamamatrix.nativeinterop.NativeLibraryLoader.<init>(NativeLibraryLoader.java:25)
+	at com.panamamatrix.nativeinterop.NativeLibraryLoader.loadDefault(NativeLibraryLoader.java:43)
+	at com.panamamatrix.nativeinterop.NativeMathEngine.<init>(NativeMathEngine.java:15)
+	at com.panamamatrix.nativeinterop.NativeMathEngineTest.loadNativeLibrary(NativeMathEngineTest.java:15)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+Caused by: java.lang.IllegalArgumentException: Cannot open library: C:\Users\Sanika Bhosale\OneDrive\Documents\Desktop\Projects\Sanika-Portfolio-Updated\panamamatrix\target\native\panamamatrix.dll
+	at java.base/java.lang.foreign.SymbolLookup.libraryLookup(SymbolLookup.java:350)
+	at java.base/java.lang.foreign.SymbolLookup.libraryLookup(SymbolLookup.java:335)
+	at com.panamamatrix.nativeinterop.NativeLibraryLoader.<init>(NativeLibraryLoader.java:22)
+	... 5 more
+

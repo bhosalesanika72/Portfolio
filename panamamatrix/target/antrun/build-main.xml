@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="maven-antrun-" default="main">
+  <target name="main">
+    <mkdir dir="C:\Users\Sanika Bhosale\OneDrive\Documents\Desktop\Projects\Sanika-Portfolio-Updated\panamamatrix\target/native" />
+    <exec failonerror="true" executable="gcc">
+      <arg value="-std=c11" />
+      <arg value="-O2" />
+      <arg value="-Wall" />
+      <arg value="-Wextra" />
+      <arg value="-shared" />
+      <arg value="-o" />
+      <arg value="C:\Users\Sanika Bhosale\OneDrive\Documents\Desktop\Projects\Sanika-Portfolio-Updated\panamamatrix\target/native/panamamatrix.dll" />
+      <arg value="C:\Users\Sanika Bhosale\OneDrive\Documents\Desktop\Projects\Sanika-Portfolio-Updated\panamamatrix/src/main/c/native_math.c" />
+    </exec>
+  </target>
+</project>
